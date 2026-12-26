@@ -1,0 +1,8 @@
+node_modules/
+dist/
+backups/
+backend/hospitality.db
+backend/__pycache__/
+backend/routers/__pycache__/
+.git/
+/hotel_matoshree_deep_hindi_guide.mp4

@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#faf7f2] text-stone-900;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom scrollbars for warm Pune hospitality UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(231, 229, 228, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 162, 158, 0.7);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.9);
+}
+
+.pune-card {
+  @apply bg-white border border-stone-200/90 rounded-2xl shadow-sm;
+}
+
+.pune-card-elevated {
+  @apply bg-white border border-orange-200/70 rounded-2xl shadow-md shadow-orange-950/5;
+}
+
+.badge-occupied {
+  @apply bg-amber-100 text-amber-800 border border-amber-300;
+}
+.badge-available {
+  @apply bg-emerald-100 text-emerald-800 border border-emerald-300;
+}
+.badge-dirty {
+  @apply bg-rose-100 text-rose-800 border border-rose-300;
+}
+.badge-reserved {
+  @apply bg-indigo-100 text-indigo-800 border border-indigo-300;
+}
+.badge-maintenance {
+  @apply bg-stone-100 text-stone-700 border border-stone-300;
+}
